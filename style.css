@@ -1,0 +1,504 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  color: #000;
+  background: #fff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 28px;
+  background: #b8d5dd;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 18px;
+  color: #1e7b5c;
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  font-size: 13px;
+}
+
+.btn-small {
+  background: #6f9fae;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 4px;
+}
+
+/* Hero */
+.hero {
+  background: #5b94bb;
+  color: #fff;
+  padding: 60px 50px 150px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 16px;
+  font-weight: 600;
+  max-width: 560px;
+}
+
+/* Narxlar */
+.prices {
+  padding: 50px;
+}
+
+.prices h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 8px;
+}
+
+.card {
+  flex: 1;
+  background: #b8d5dd;
+  padding: 14px;
+}
+
+.card h3 {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.price span {
+  font-size: 12px;
+  font-weight: 400;
+  color: #666;
+}
+
+.text {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 12px;
+  min-height: 52px;
+}
+
+.card button {
+  width: 100%;
+  padding: 6px;
+  background: #6f9fae;
+  border: none;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Telefon uchun */
+@media (max-width: 700px) {
+  .cards {
+    flex-direction: column;
+  }
+
+  .hero,
+  .prices {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  color: #000;
+  background: #fff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  background: #b9d6de;
+  padding: 32px 40px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+  color: #0e6e56;
+}
+
+/* Kirish kartasi */
+.login-card {
+  width: 540px;
+  max-width: 90%;
+  margin: 72px auto;
+  padding: 48px 72px 36px;
+  background: #b9d6de;
+  border-radius: 8px;
+}
+
+.login-card h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.login-card label {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+.login-card input {
+  width: 100%;
+  height: 43px;
+  padding-left: 30px;
+  margin-bottom: 55px;
+  background: transparent;
+  border: 1px solid #222;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.login-card input::placeholder {
+  color: #666;
+}
+
+.login-card button {
+  display: block;
+  width: 250px;
+  height: 43px;
+  margin: -15px auto 0;
+  background: #0e6e56;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Telefon uchun */
+@media (max-width: 600px) {
+  .login-card {
+    padding: 32px 24px;
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  color: #000;
+  background: #fff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+  padding: 30px 44px;
+  background: #b9d6de;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  color: #0e6e56;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 40px;
+  font-size: 16px;
+}
+
+/* Asosiy blok */
+.panel {
+  margin: 28px 33px;
+  padding: 36px 26px 50px;
+  background: #b9d6de;
+  border-radius: 8px;
+}
+
+.panel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 22px 0 0;
+}
+
+.panel-top h1 {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.btn {
+  background: #0e6e56;
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 10px 12px;
+  border-radius: 4px;
+}
+
+/* Filtrlar */
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 36px 0 70px 4px;
+  flex-wrap: wrap;
+}
+
+.filters select {
+  padding: 10px 8px;
+  background: transparent;
+  border: 1px solid #222;
+  border-radius: 4px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* Jadval */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: separate;
+  border-spacing: 12px 14px;
+  text-align: center;
+}
+
+th {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.time {
+  width: 80px;
+  font-size: 14px;
+  text-align: left;
+}
+
+td {
+  width: 15%;
+}
+
+.lesson,
+.empty {
+  height: 44px;
+  border-radius: 4px;
+}
+
+.lesson {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 4px;
+}
+
+.empty {
+  border: 1px solid #222;
+}
+
+/* Fan ranglari */
+.mat    { background: #e6eefa; }
+.fizika { background: #dff2ec; }
+.ingliz { background: #e9e6fa; }
+.dastur { background: #fbe9d2; }
+
+/* Telefon uchun */
+@media (max-width: 700px) {
+  .navbar {
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .panel {
+    margin: 16px;
+    padding: 20px 16px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  color: #000;
+  background: #fff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 40px;
+  background: #b9d6de;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  color: #0e6e56;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 30px;
+  font-size: 16px;
+  padding-right: 20px;
+}
+
+/* Asosiy blok */
+.panel {
+  min-height: 560px;
+  margin: 35px 28px;
+  padding: 36px 30px 40px;
+  background: #b9d6de;
+  border-radius: 4px;
+}
+
+.panel h1 {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+form {
+  margin: 34px 24px 0;
+}
+
+/* Maydonlar */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 50px;
+}
+
+.field label {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+.field select {
+  width: 100%;
+  height: 40px;
+  padding: 0 20px;
+  background: transparent;
+  color: #555;
+  border: 1px solid #222;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+/* Tugma */
+button {
+  display: block;
+  margin: 50px 0 0 auto;
+  padding: 10px 28px;
+  background: #0e6e56;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Telefon uchun */
+@media (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .navbar nav {
+    gap: 16px;
+    padding-right: 0;
+  }
+
+  .panel {
+    margin: 16px;
+    padding: 24px 16px;
+  }
+
+  form {
+    margin: 24px 0 0;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+.muhaa{
+  border-radius: 8px;
+  background-color:#0F6E56;
+  color: white;
+  padding: 10px 30px;
+  margin-left: 150px;
+}
